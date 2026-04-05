@@ -1,0 +1,8 @@
+[package]
+name = "hivestream-theater"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glib = "0.22.4"
+gtk = { version = "0.11.2", package = "gtk4", features = ["v4_12"] }

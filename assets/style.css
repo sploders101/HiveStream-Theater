@@ -1,0 +1,17 @@
+.home-tile {
+  padding: 0px;
+}
+
+grid-tile {
+  padding: 0px;
+  border-radius: 12px;
+}
+
+.home-grid > child {
+  transition: 100ms background;
+  padding: 3px;
+  margin: 3px;
+}
+.home-grid > child:selected {
+  background-color: @accent_bg_color;
+}
