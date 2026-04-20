@@ -61,5 +61,6 @@ pub fn new_navgrid(items: Vec<NavItem>) -> gtk::GridView {
 
 pub struct NavItem {
     pub name: String,
+    pub app_id: String,
     pub icon: String,
 }
